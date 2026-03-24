@@ -73,7 +73,7 @@ class BookingService {
         System.out.println("\nAllocated Rooms:");
         for (Map.Entry<String, Set<String>> entry : allocatedRooms.entrySet()) {
             System.out.println(entry.getKey() + " -> " + entry.getValue());
-        }
+        }                                                                                                                                                                                                                                                                                                               v                                              v
     }
 }
 public class UseCase6RoomAllocationService {
@@ -90,3 +90,5 @@ public class UseCase6RoomAllocationService {
         inventory.displayInventory();
     }
 }
+
+
